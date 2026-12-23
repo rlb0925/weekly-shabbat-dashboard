@@ -1,6 +1,12 @@
 name: Refresh Shabbat information
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "communities.json"
+      - "scripts/update-shabbat.mjs"
   schedule:
     - cron: "17 */6 * * *"
 permissions:
