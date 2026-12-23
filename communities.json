@@ -40,9 +40,9 @@
     "name": "West Palm",
     "place": "West Palm Beach, Florida",
     "timezone": "America/New_York",
-    "source": "",
-    "sourceLabel": "Official West Palm community source",
-    "mode": "needs-source"
+    "source": "https://www.jewishwpb.com/",
+    "sourceLabel": "Chabad of West Palm Beach",
+    "mode": "chabadone"
   },
   {
     "id": "west-boynton",
