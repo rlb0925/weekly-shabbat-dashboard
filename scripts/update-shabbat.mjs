@@ -49,7 +49,7 @@ async function fetchCommunity(community) {
 
     const candleLighting = localTime(candles?.date, community.timezone);
     const shabbatEnds = localTime(havdalah?.date, community.timezone);
-    const parsha = parashat?.title?.replace(/^Parashat\\s+/i, "").trim() || null;
+    const parsha = parashat?.title?.replace(/^Parashat\s+/i, "").trim() || null;
 
     const dateForLabel = candles?.date || havdalah?.date;
     const localDateLabel = dateForLabel
