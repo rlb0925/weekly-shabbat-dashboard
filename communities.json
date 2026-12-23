@@ -4,71 +4,71 @@
     "name": "Mendham & Chester",
     "place": "Mendham, NJ 07945",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/07945/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=07945&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "kent-state",
     "name": "Kent State",
     "place": "Kent, OH 44240",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/44240/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=44240&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "montgomery-county",
     "name": "Montgomery County",
     "place": "Ambler, PA 19002",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/19002/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=19002&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "manhattan-beach",
     "name": "Manhattan Beach",
     "place": "Brooklyn, NY 11235",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/11235/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=11235&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "west-palm",
     "name": "West Palm",
     "place": "West Palm Beach, FL 33411",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/33411/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=33411&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "west-boynton",
     "name": "West Boynton",
     "place": "Boynton Beach, FL 33472",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/33472/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=33472&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "spokane",
     "name": "Spokane",
     "place": "Spokane, WA 99223",
     "timezone": "America/Los_Angeles",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/99223/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=99223&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   },
   {
     "id": "beach-haven",
     "name": "Beach Haven",
     "place": "Brooklyn, NY 11223",
     "timezone": "America/New_York",
-    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/11223/locationtype/2",
-    "sourceLabel": "Chabad.org Shabbat Times",
-    "mode": "chabad-calendar"
+    "source": "https://www.hebcal.com/shabbat?cfg=json&zip=11223&b=18&M=on&leyning=off",
+    "sourceLabel": "Hebcal Public API",
+    "mode": "hebcal-api"
   }
 ]
