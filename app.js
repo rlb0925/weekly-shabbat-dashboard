@@ -1,7 +1,7 @@
 const grid=document.getElementById("community-grid");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function fmtUpdated(v){if(!v)return"Not updated yet";const d=new Date(v);return Number.isNaN(d.getTime())?"Not updated yet":"Updated "+d.toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"UTC"})+" UTC"}
-function card(c){const ok=c.status==="available";return '<article class="community-card"><div class="card-top"><div><h3 class="community-name">'+esc(c.name)+'</h3><div class="community-place">'+esc(c.place||"")+'</div></div><span class="legend-chip '+(ok?"verified":"pending")+'">'+(ok?"Data available":"Needs checking")+'</span></div><div class="card-data"><div><div class="data-label">Candle lighting</div><div class="data-value '+(c.candleLighting?"":"empty")+'">'+esc(c.candleLighting||"Awaiting source")+'</div></div><div><div class="data-label">Shabbat ends</div><div class="data-value '+(c.shabbatEnds?"":"empty")+'">'+esc(c.shabbatEnds||"Awaiting source")+'</div></div></div><div class="parsha"><div class="data-label">Weekly Torah portion</div><div class="data-value '+(c.parsha?"":"empty")+'">'+esc(c.parsha||"Awaiting source")+'</div></div><div class="card-bottom"><span>'+esc(c.localDateLabel||"Local time zone: "+(c.timezone||"Not set"))+'</span><a class="source-link" href="'+esc(c.source||"#")+'" target="_blank" rel="noopener">Official source ↗</a></div></article>'}
+function card(c){const ok=c.status==="available";return '<article class="community-card"><div class="card-top"><div><h3 class="community-name">'+esc(c.name)+'</h3><div class="community-place">'+esc(c.place||"")+'</div></div><span class="legend-chip '+(ok?"verified":"pending")+'">'+(ok?"Data available":"Needs checking")+'</span></div><div class="card-data"><div><div class="data-label">Candle lighting</div><div class="data-value '+(c.candleLighting?"":"empty")+'">'+esc(c.candleLighting||"Awaiting source")+'</div></div><div><div class="data-label">Shabbat ends</div><div class="data-value '+(c.shabbatEnds?"":"empty")+'">'+esc(c.shabbatEnds||"Awaiting source")+'</div></div></div><div class="card-bottom"><span>'+esc(c.localDateLabel||"Local time zone: "+(c.timezone||"Not set"))+'</span><a class="source-link" href="'+esc(c.source||"#")+'" target="_blank" rel="noopener">Official source ↗</a></div></article>'}
 const monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const weekdayNames=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 let calendarData=null;
@@ -67,6 +67,8 @@ async function init(){
   const data=await dr.json(),config=await cr.json(),calendar=await calr.json();
   const byId=new Map((data.communities||[]).map(x=>[x.id,x]));
   const all=config.map(c=>({...c,...(byId.get(c.id)||{}),source:byId.get(c.id)?.source||c.source}));
+  const weeklyParsha=all.find(c=>c.parsha)?.parsha||"Awaiting source";
+  document.getElementById("weekly-parsha-title").textContent=weeklyParsha;
   grid.innerHTML=all.map(card).join("");
   document.getElementById("coverage-label").textContent=all.filter(c=>c.status==="available").length+" of 8 community schedules loaded";
   document.getElementById("update-label").textContent=fmtUpdated(data.generatedAt);
