@@ -5,7 +5,8 @@ function card(c){const ok=c.status==="available";return '<article class="communi
 const monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const weekdayNames=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 let calendarData=null;
-let selectedYear=new Date().getFullYear();\nlet selectedMonth=new Date().getMonth();
+let selectedYear=new Date().getFullYear();
+let selectedMonth=new Date().getMonth();
 function buildMonth(year,month,items){
  const first=new Date(Date.UTC(year,month,1)).getUTCDay();
  const offset=(first+6)%7;
