@@ -69,7 +69,7 @@ async function fetchCommunity(community) {
       shabbatEnds,
       parsha,
       localDateLabel,
-      status: complete ? "verified" : "pending",
+      status: complete ? "available" : "pending",
       note: complete
         ? "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
         : "Hebcal responded, but one or more required Shabbat details were missing."
