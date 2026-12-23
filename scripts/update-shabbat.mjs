@@ -49,7 +49,7 @@ async function fetchCommunity(community) {
 
     const candleLighting = localTime(candles?.date, community.timezone);
     const shabbatEnds = localTime(havdalah?.date, community.timezone);
-    const parsha = parashat?.title?.replace(/^Parashat\s+/i, "").trim() || null;
+    const parsha = parashat?.title?.replace(/^Parashat\\s+/i, "").trim() || null;
 
     const dateForLabel = candles?.date || havdalah?.date;
     const localDateLabel = dateForLabel
@@ -82,6 +82,52 @@ async function fetchCommunity(community) {
   }
 }
 
+async function fetchJewishYear(year) {
+  const params = new URLSearchParams({
+    v: "1",
+    cfg: "json",
+    year: String(year),
+    month: "x",
+    d: "on",
+    maj: "on",
+    min: "on",
+    mod: "on",
+    nx: "on",
+    mf: "on",
+    ss: "on",
+    s: "on",
+    o: "on",
+    mvch: "on",
+    i: "off"
+  });
+  const url = "https://www.hebcal.com/hebcal?" + params.toString();
+  const response = await fetch(url, {
+    headers: { "user-agent": "ShabbatTogether/1.0 (annual Jewish calendar)" },
+    signal: AbortSignal.timeout(30000)
+  });
+  if (!response.ok) throw new Error("Hebcal calendar request failed for " + year + ": HTTP " + response.status);
+  const payload = await response.json();
+  if (!Array.isArray(payload.items)) throw new Error("Hebcal returned no calendar items for " + year);
+
+  const items = payload.items
+    .filter(item => item.date && item.category)
+    .map(item => ({
+      date: item.date.slice(0, 10),
+      title: item.title || "",
+      hdate: item.hdate || "",
+      category: item.category,
+      subcat: item.subcat || null,
+      link: item.link || null,
+      memo: item.memo || null
+    }));
+
+  const hebrewDateCount = items.filter(item => item.category === "hebdate").length;
+  if (hebrewDateCount < 350) {
+    throw new Error("Hebcal returned an incomplete Hebrew date range for " + year + " (" + hebrewDateCount + " dates)");
+  }
+  return { items, hebrewDateCount };
+}
+
 const results = await Promise.all(communities.map(fetchCommunity));
 const weekOf = results.find(c => c.localDateLabel)?.localDateLabel || "Current Shabbat";
 const output = {
@@ -90,10 +136,27 @@ const output = {
   attribution: "Shabbat times and Torah portions provided by Hebcal.com, CC BY 4.0",
   communities: results
 };
-
 await fs.writeFile("data.json", JSON.stringify(output, null, 2) + "\n");
+
+const currentYear = new Date().getUTCFullYear();
+const years = {};
+for (const year of [currentYear, currentYear + 1]) {
+  years[String(year)] = await fetchJewishYear(year);
+}
+const calendarOutput = {
+  generatedAt: checkedAt,
+  source: "Hebcal.com Jewish Calendar REST API",
+  license: "CC BY 4.0",
+  calendarMode: "Diaspora",
+  years
+};
+await fs.writeFile("calendar.json", JSON.stringify(calendarOutput, null, 2) + "\n");
+
 console.log(results.map(c =>
   c.name + ": " + c.status + " | candle " + (c.candleLighting || "missing") +
   " | ends " + (c.shabbatEnds || "missing") +
   " | parsha " + (c.parsha || "missing")
 ).join("\n"));
+for (const [year, data] of Object.entries(years)) {
+  console.log("Jewish calendar " + year + ": " + data.hebrewDateCount + " Hebrew dates, " + data.items.length + " total calendar entries");
+}
