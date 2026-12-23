@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mendham-chester",
+    "name": "Mendham & Chester",
+    "place": "Mendham, New Jersey",
+    "timezone": "America/New_York",
+    "source": "https://www.chabadmc.org/",
+    "sourceLabel": "Chabad of Mendham & Chester",
+    "mode": "chabadone"
+  },
+  {
+    "id": "kent-state",
+    "name": "Kent State",
+    "place": "Kent, Ohio",
+    "timezone": "America/New_York",
+    "source": "https://www.jewishksu.com/",
+    "sourceLabel": "Jewish KSU",
+    "mode": "chabadone"
+  },
+  {
+    "id": "montgomery-county",
+    "name": "Montgomery County",
+    "place": "Ambler, Pennsylvania",
+    "timezone": "America/New_York",
+    "source": "https://www.jewishmc.com/",
+    "sourceLabel": "Chabad Lubavitch of Montgomery County",
+    "mode": "chabadone"
+  },
+  {
+    "id": "manhattan-beach",
+    "name": "Manhattan Beach",
+    "place": "Brooklyn, New York",
+    "timezone": "America/New_York",
+    "source": "https://www.chabadmanhattanbeach.com/",
+    "sourceLabel": "Neshama - Chabad of Manhattan Beach",
+    "mode": "chabadone"
+  },
+  {
+    "id": "west-palm",
+    "name": "West Palm",
+    "place": "West Palm Beach, Florida",
+    "timezone": "America/New_York",
+    "source": "",
+    "sourceLabel": "Official West Palm community source",
+    "mode": "needs-source"
+  },
+  {
+    "id": "west-boynton",
+    "name": "West Boynton",
+    "place": "Boynton Beach, Florida",
+    "timezone": "America/New_York",
+    "source": "https://www.chabadwestboynton.com/",
+    "sourceLabel": "Chabad Jewish Center of West Boynton",
+    "mode": "chabadone"
+  },
+  {
+    "id": "spokane",
+    "name": "Spokane",
+    "place": "Spokane, Washington",
+    "timezone": "America/Los_Angeles",
+    "source": "https://www.jewishspokane.com/",
+    "sourceLabel": "Chabad of Spokane County",
+    "mode": "chabadone"
+  },
+  {
+    "id": "beach-haven",
+    "name": "Beach Haven",
+    "place": "Brooklyn, New York 11223",
+    "timezone": "America/New_York",
+    "source": "https://www.jewishgravesend.com/prayer-schedule",
+    "sourceLabel": "Beach Haven Jewish Center / Jewish Gravesend",
+    "mode": "manual-review"
+  }
+]
