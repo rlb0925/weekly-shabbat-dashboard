@@ -8,7 +8,7 @@ GitHub Actions checks the configured official websites every six hours and can a
 Each community has its own source URL and local time zone. The updater does not use a shared generic location or silently substitute another community's schedule. A card is marked Verified only when candle lighting, Shabbat ending, and the weekly Torah portion are all found on that community's official source. Otherwise it displays Needs checking.
 
 ## Source notes
-- West Palm's exact official community website still needs confirmation. The Palm Beach Island Chabad site is not assumed to be the West Palm source.
+- West Palm is configured to use Chabad of West Palm Beach at jewishwpb.com, not the separate Palm Beach Island Chabad site.
 - Beach Haven means Beach Haven Jewish Center at 723 Avenue Z, Brooklyn, NY 11223. Its prayer schedule page gives service times relative to candle lighting but does not publish weekly candle lighting and Havdalah. This card stays pending until a direct weekly source is confirmed.
 - Conservative extraction is intentional. If a site uses a different page layout, it needs a source-specific parser before it can be marked verified.
 
