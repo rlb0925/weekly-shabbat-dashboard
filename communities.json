@@ -2,73 +2,73 @@
   {
     "id": "mendham-chester",
     "name": "Mendham & Chester",
-    "place": "Mendham, New Jersey",
+    "place": "Mendham, NJ 07945",
     "timezone": "America/New_York",
-    "source": "https://www.chabadmc.org/",
-    "sourceLabel": "Chabad of Mendham & Chester",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/07945/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "kent-state",
     "name": "Kent State",
-    "place": "Kent, Ohio",
+    "place": "Kent, OH 44240",
     "timezone": "America/New_York",
-    "source": "https://www.jewishksu.com/",
-    "sourceLabel": "Jewish KSU",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/44240/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "montgomery-county",
     "name": "Montgomery County",
-    "place": "Ambler, Pennsylvania",
+    "place": "Ambler, PA 19002",
     "timezone": "America/New_York",
-    "source": "https://www.jewishmc.com/",
-    "sourceLabel": "Chabad Lubavitch of Montgomery County",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/19002/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "manhattan-beach",
     "name": "Manhattan Beach",
-    "place": "Brooklyn, New York",
+    "place": "Brooklyn, NY 11235",
     "timezone": "America/New_York",
-    "source": "https://www.chabadmanhattanbeach.com/",
-    "sourceLabel": "Neshama - Chabad of Manhattan Beach",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/11235/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "west-palm",
     "name": "West Palm",
-    "place": "West Palm Beach, Florida",
+    "place": "West Palm Beach, FL 33411",
     "timezone": "America/New_York",
-    "source": "https://www.jewishwpb.com/",
-    "sourceLabel": "Chabad of West Palm Beach",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/33411/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "west-boynton",
     "name": "West Boynton",
-    "place": "Boynton Beach, Florida",
+    "place": "Boynton Beach, FL 33472",
     "timezone": "America/New_York",
-    "source": "https://www.chabadwestboynton.com/",
-    "sourceLabel": "Chabad Jewish Center of West Boynton",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/33472/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "spokane",
     "name": "Spokane",
-    "place": "Spokane, Washington",
+    "place": "Spokane, WA 99223",
     "timezone": "America/Los_Angeles",
-    "source": "https://www.jewishspokane.com/",
-    "sourceLabel": "Chabad of Spokane County",
-    "mode": "chabadone"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/99223/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   },
   {
     "id": "beach-haven",
     "name": "Beach Haven",
-    "place": "Brooklyn, New York 11223",
+    "place": "Brooklyn, NY 11223",
     "timezone": "America/New_York",
-    "source": "https://www.jewishgravesend.com/prayer-schedule",
-    "sourceLabel": "Beach Haven Jewish Center / Jewish Gravesend",
-    "mode": "manual-review"
+    "source": "https://www.chabad.org/calendar/candlelighting.htm/locationid/11223/locationtype/2",
+    "sourceLabel": "Chabad.org Shabbat Times",
+    "mode": "chabad-calendar"
   }
 ]
