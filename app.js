@@ -5,7 +5,7 @@ function card(c){const ok=c.status==="available";return '<article class="communi
 const monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const weekdayNames=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 let calendarData=null;
-let selectedYear=new Date().getFullYear();
+let selectedYear=new Date().getFullYear();\nlet selectedMonth=new Date().getMonth();
 function buildMonth(year,month,items){
  const first=new Date(Date.UTC(year,month,1)).getUTCDay();
  const offset=(first+6)%7;
@@ -34,22 +34,29 @@ function renderCalendar(){
  if(!calendarData)return;
  const yearPack=calendarData.years?.[String(selectedYear)];
  const host=document.getElementById("calendar-grid");
- if(!yearPack){host.innerHTML='<div class="loading-card">Calendar data for this year is not available yet.</div>';return}
+ if(!yearPack){host.innerHTML='<div class="loading-card">Calendar data for this month is not available yet.</div>';return}
  const items=yearPack.items||[];
- host.innerHTML=monthNames.map((_,m)=>buildMonth(selectedYear,m,items)).join("");
- document.getElementById("calendar-year").value=String(selectedYear);
- document.getElementById("year-prev").disabled=selectedYear<=Math.min(...Object.keys(calendarData.years).map(Number));
- document.getElementById("year-next").disabled=selectedYear>=Math.max(...Object.keys(calendarData.years).map(Number));
+ host.innerHTML=buildMonth(selectedYear,selectedMonth,items);
+ document.getElementById("calendar-month-label").textContent=monthNames[selectedMonth]+" "+selectedYear;
+ const years=Object.keys(calendarData.years||{}).map(Number);
+ const firstYear=Math.min(...years),lastYear=Math.max(...years);
+ document.getElementById("month-prev").disabled=selectedYear===firstYear&&selectedMonth===0;
+ document.getElementById("month-next").disabled=selectedYear===lastYear&&selectedMonth===11;
+}
+function moveMonth(delta){
+ selectedMonth+=delta;
+ if(selectedMonth<0){selectedMonth=11;selectedYear--}
+ if(selectedMonth>11){selectedMonth=0;selectedYear++}
+ renderCalendar();
 }
 function setupCalendar(data){
  calendarData=data;
  const years=Object.keys(data.years||{}).map(Number).sort((a,b)=>a-b);
- const select=document.getElementById("calendar-year");
- select.innerHTML=years.map(y=>'<option value="'+y+'">'+y+'</option>').join("");
- selectedYear=years.includes(new Date().getFullYear())?new Date().getFullYear():years[0];
- select.addEventListener("change",()=>{selectedYear=Number(select.value);renderCalendar()});
- document.getElementById("year-prev").addEventListener("click",()=>{selectedYear--;renderCalendar()});
- document.getElementById("year-next").addEventListener("click",()=>{selectedYear++;renderCalendar()});
+ const now=new Date();
+ selectedYear=years.includes(now.getFullYear())?now.getFullYear():years[0];
+ selectedMonth=now.getMonth();
+ document.getElementById("month-prev").addEventListener("click",()=>moveMonth(-1));
+ document.getElementById("month-next").addEventListener("click",()=>moveMonth(1));
  renderCalendar();
 }
 async function init(){
