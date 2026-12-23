@@ -140,7 +140,7 @@ await fs.writeFile("data.json", JSON.stringify(output, null, 2) + "\n");
 
 const currentYear = new Date().getUTCFullYear();
 const years = {};
-for (const year of [currentYear, currentYear + 1]) {
+for (const year of [currentYear - 1, currentYear, currentYear + 1]) {
   years[String(year)] = await fetchJewishYear(year);
 }
 const calendarOutput = {
