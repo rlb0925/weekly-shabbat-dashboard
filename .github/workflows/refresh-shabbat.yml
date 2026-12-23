@@ -12,6 +12,9 @@ on:
     - cron: "17 */6 * * *"
 permissions:
   contents: write
+concurrency:
+  group: refresh-shabbat-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -29,7 +32,7 @@ jobs:
           git add data.json calendar.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Shabbat and Jewish calendar information"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main
             git push
           else
             echo "No data changes to commit."
