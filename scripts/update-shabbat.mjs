@@ -1,9 +1,9 @@
 import fs from "node:fs/promises";
 const communities=JSON.parse(await fs.readFile("communities.json","utf8"));
 const now=new Date();
-function time(html,re){const m=html.match(re);return m?.[1]?.replace(/\\s+/g," ").trim().replace(/(\\d)(AM|PM)/i,"$1 $2").toUpperCase()||null}
-function parse(html){const s=html.replace(/&nbsp;|\\u00a0/g," ").replace(/\\s+/g," ");const candle=time(s,/(?:Light Shabbat Candles at|Light Candles at)[^0-9]{0,100}([0-9]{1,2}:[0-9]{2}\\s*[AP]M)/i);const ends=time(s,/Shabbat Ends[^0-9]{0,100}([0-9]{1,2}:[0-9]{2}\\s*[AP]M)/i);const p=s.match(/(?:Weekly Torah Portion|Torah Reading)[:\\s]+([A-Z][A-Za-z-]+)/i);return{candleLighting:candle,shabbatEnds:ends,parsha:p?.[1]?.trim()||null}}
+function time(html,re){const m=html.match(re);return m?.[1]?.replace(/\s+/g," ").trim().replace(/(\d)(AM|PM)/i,"$1 $2").toUpperCase()||null}
+function parse(html){const s=html.replace(/&nbsp;|\u00a0/g," ").replace(/\s+/g," ");const candle=time(s,/(?:Light Shabbat Candles at|Light Candles at)[^0-9]{0,100}([0-9]{1,2}:[0-9]{2}\s*[AP]M)/i);const ends=time(s,/Shabbat Ends[^0-9]{0,100}([0-9]{1,2}:[0-9]{2}\s*[AP]M)/i);const p=s.match(/(?:Weekly Torah Portion|Torah Reading)[:\s]+([A-Z][A-Za-z-]+)/i);return{candleLighting:candle,shabbatEnds:ends,parsha:p?.[1]?.trim()||null}}
 const results=await Promise.all(communities.map(async c=>{const base={id:c.id,name:c.name,place:c.place,timezone:c.timezone,source:c.source,status:"pending",candleLighting:null,shabbatEnds:null,parsha:null,checkedAt:now.toISOString()};if(!c.source)return{...base,note:"No source URL is configured."};try{const r=await fetch(c.source,{headers:{"user-agent":"ShabbatTogether/1.0 weekly source checker"},signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error("HTTP "+r.status);const x=parse(await r.text()),complete=!!(x.candleLighting&&x.shabbatEnds&&x.parsha);return{...base,...x,status:complete?"verified":"pending",note:complete?"All three weekly details were extracted from Chabad.org.":"Chabad.org page reached, but one or more weekly details were not reliably found."}}catch(e){return{...base,note:"Could not read Chabad.org source: "+e.message}}}));
 const weekOf=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",month:"long",day:"numeric",year:"numeric"}).format(now);
-await fs.writeFile("data.json",JSON.stringify({generatedAt:now.toISOString(),weekOf,communities:results},null,2)+"\\n");
-console.log(results.map(c=>c.name+": "+c.status+" - "+c.note).join("\\n"));
+await fs.writeFile("data.json",JSON.stringify({generatedAt:now.toISOString(),weekOf,communities:results},null,2)+"\n");
+console.log(results.map(c=>c.name+": "+c.status+" - "+c.note).join("\n"));
