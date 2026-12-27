@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:56:02.071Z",
+  "generatedAt": "2026-12-27T13:31:32.215Z",
   "weekOf": "Friday, January 1",
   "attribution": "Shabbat times and Torah portions provided by Hebcal.com, CC BY 4.0",
   "communities": [
@@ -15,7 +15,7 @@
       "shabbatEnds": "5:28 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -30,7 +30,7 @@
       "shabbatEnds": "5:54 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -45,7 +45,7 @@
       "shabbatEnds": "5:31 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -60,7 +60,7 @@
       "shabbatEnds": "5:25 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -75,7 +75,7 @@
       "shabbatEnds": "6:17 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -90,7 +90,7 @@
       "shabbatEnds": "6:18 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -101,11 +101,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=99223&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "3:44 PM",
-      "shabbatEnds": "4:56 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "candleLighting": "3:50 PM",
+      "shabbatEnds": "5:02 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -120,7 +120,7 @@
       "shabbatEnds": "5:25 PM",
       "parsha": "Shemot",
       "localDateLabel": "Friday, January 1",
-      "checkedAt": "2026-12-27T05:56:02.071Z",
+      "checkedAt": "2026-12-27T13:31:32.215Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     }
   ]
