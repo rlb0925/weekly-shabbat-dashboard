@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T21:58:45.300Z",
-  "weekOf": "Friday, December 25",
+  "generatedAt": "2026-12-27T05:56:02.071Z",
+  "weekOf": "Friday, January 1",
   "attribution": "Shabbat times and Torah portions provided by Hebcal.com, CC BY 4.0",
   "communities": [
     {
@@ -11,11 +11,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=07945&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "4:18 PM",
-      "shabbatEnds": "5:22 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "4:23 PM",
+      "shabbatEnds": "5:28 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -26,11 +26,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=44240&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "4:44 PM",
-      "shabbatEnds": "5:49 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "4:49 PM",
+      "shabbatEnds": "5:54 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -41,11 +41,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=19002&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "4:22 PM",
-      "shabbatEnds": "5:26 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "4:27 PM",
+      "shabbatEnds": "5:31 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -56,11 +56,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=11235&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "4:16 PM",
-      "shabbatEnds": "5:20 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "4:21 PM",
+      "shabbatEnds": "5:25 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -71,11 +71,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=33411&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "5:17 PM",
-      "shabbatEnds": "6:13 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "5:21 PM",
+      "shabbatEnds": "6:17 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -86,11 +86,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=33472&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "5:17 PM",
-      "shabbatEnds": "6:13 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "5:21 PM",
+      "shabbatEnds": "6:18 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -105,7 +105,7 @@
       "shabbatEnds": "4:56 PM",
       "parsha": "Vayechi",
       "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     },
     {
@@ -116,11 +116,11 @@
       "source": "https://www.hebcal.com/shabbat?cfg=json&zip=11223&b=18&M=on&leyning=off",
       "sourceLabel": "Hebcal Public API",
       "status": "available",
-      "candleLighting": "4:16 PM",
-      "shabbatEnds": "5:20 PM",
-      "parsha": "Vayechi",
-      "localDateLabel": "Friday, December 25",
-      "checkedAt": "2026-12-26T21:58:45.300Z",
+      "candleLighting": "4:21 PM",
+      "shabbatEnds": "5:25 PM",
+      "parsha": "Shemot",
+      "localDateLabel": "Friday, January 1",
+      "checkedAt": "2026-12-27T05:56:02.071Z",
       "note": "Times and Torah portion retrieved from Hebcal. Standard settings: 18-minute candle lighting and nightfall Havdalah."
     }
   ]
