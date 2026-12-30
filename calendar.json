@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:05:44.706Z",
+  "generatedAt": "2026-12-30T06:43:57.647Z",
   "source": "Hebcal.com Jewish Calendar REST API",
   "license": "CC BY 4.0",
   "calendarMode": "Diaspora",
@@ -21,7 +21,7 @@
           "hdate": "1 Tevet 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -30,7 +30,7 @@
           "hdate": "1 Tevet 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2024?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -48,7 +48,7 @@
           "hdate": "2 Tevet 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2024?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -138,7 +138,7 @@
           "hdate": "10 Tevet 5785",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/asara-btevet-20250110?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/12?us=js&um=api",
           "memo": "Fast commemorating the siege of Jerusalem"
         },
         {
@@ -363,7 +363,7 @@
           "hdate": "1 Sh'vat 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-shvat-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/14?us=js&um=api",
           "memo": "Start of month of Sh’vat on the Hebrew calendar. שְׁבָט (transliterated Sh’vat or Shevat) is the 5th month of the civil Hebrew year and the 11th month of the biblical Hebrew year. It has 30 days and corresponds to January or February on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -471,7 +471,7 @@
           "hdate": "10 Sh'vat 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shirah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/15?us=js&um=api",
           "memo": "Shabbat of Song. Shabbat that includes Parashat Beshalach"
         },
         {
@@ -525,7 +525,7 @@
           "hdate": "15 Sh'vat 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bishvat-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/16?us=js&um=api",
           "memo": "New Year for Trees. Tu BiShvat is one of four “New Years” mentioned in the Mishnah"
         },
         {
@@ -696,7 +696,7 @@
           "hdate": "30 Sh'vat 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/17?us=js&um=api",
           "memo": "Start of month of Adar on the Hebrew calendar. Adar (אֲדָר) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 29 days and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -723,7 +723,7 @@
           "hdate": "1 Adar 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shekalim-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/1c?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Adar. Read in preparation for Purim"
         },
         {
@@ -732,7 +732,7 @@
           "hdate": "1 Adar 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/17?us=js&um=api",
           "memo": "Start of month of Adar on the Hebrew calendar. Adar (אֲדָר) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 29 days and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -813,7 +813,7 @@
           "hdate": "8 Adar 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-zachor-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/1e?us=js&um=api",
           "memo": "Shabbat of Remembrance. Shabbat before Purim"
         },
         {
@@ -867,7 +867,7 @@
           "hdate": "13 Adar 5785",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-esther-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/1f?us=js&um=api",
           "memo": "Fast of Esther"
         },
         {
@@ -876,7 +876,7 @@
           "hdate": "13 Adar 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -894,7 +894,7 @@
           "hdate": "14 Adar 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -921,7 +921,7 @@
           "hdate": "15 Adar 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/shushan-purim-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/21?us=js&um=api",
           "memo": "Purim celebrated in Jerusalem and walled cities"
         },
         {
@@ -939,7 +939,7 @@
           "hdate": "16 Adar 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/purim-meshulash-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/22?us=js&um=api",
           "memo": "Triple Purim, spanning 3 days in Jerusalem and walled cities. It occurs when the 15th of Adar coincides with Shabbat"
         },
         {
@@ -1011,7 +1011,7 @@
           "hdate": "22 Adar 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-parah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/23?us=js&um=api",
           "memo": "Shabbat of the Red Heifer. Shabbat before Shabbat HaChodesh, in preparation for Passover"
         },
         {
@@ -1092,7 +1092,7 @@
           "hdate": "29 Adar 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hachodesh-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/24?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Nissan. Read in preparation for Passover"
         },
         {
@@ -1119,7 +1119,7 @@
           "hdate": "1 Nisan 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-nisan-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/25?us=js&um=api",
           "memo": "Start of month of Nisan on the Hebrew calendar. נִיסָן (transliterated Nisan or Nissan) is the 7th month of the civil Hebrew year (8th on leap years) and the 1st month of the biblical Hebrew year. It has 30 days and corresponds to March or April on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -1218,7 +1218,7 @@
           "hdate": "10 Nisan 5785",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haaliyah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/28?us=js&um=api",
           "memo": "Recognizes Aliyah, immigration to the Jewish State of Israel"
         },
         {
@@ -1245,7 +1245,7 @@
           "hdate": "12 Nisan 5785",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-bechorot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/29?us=js&um=api",
           "memo": "Fast of the First Born"
         },
         {
@@ -1281,7 +1281,7 @@
           "hdate": "14 Nisan 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hagadol-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/27?us=js&um=api",
           "memo": "Shabbat before Pesach (The Great Shabbat)"
         },
         {
@@ -1290,7 +1290,7 @@
           "hdate": "14 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1308,7 +1308,7 @@
           "hdate": "15 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1326,7 +1326,7 @@
           "hdate": "16 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1353,7 +1353,7 @@
           "hdate": "17 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1380,7 +1380,7 @@
           "hdate": "18 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1407,7 +1407,7 @@
           "hdate": "19 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1434,7 +1434,7 @@
           "hdate": "20 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1461,7 +1461,7 @@
           "hdate": "21 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1488,7 +1488,7 @@
           "hdate": "22 Nisan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -1569,7 +1569,7 @@
           "hdate": "26 Nisan 5785",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hashoah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2b?us=js&um=api",
           "memo": "Holocaust Memorial Day"
         },
         {
@@ -1668,7 +1668,7 @@
           "hdate": "30 Nisan 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -1695,7 +1695,7 @@
           "hdate": "1 Iyyar 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -1722,7 +1722,7 @@
           "hdate": "2 Iyyar 5785",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hazikaron-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2d?us=js&um=api",
           "memo": "Israeli Memorial Day. Remembers those who died in the War of Independence and other wars in Israel. The full name of the holiday is Yom HaZikaron LeHalalei Ma’arakhot Yisrael ul’Nifge’ei Pe’ulot HaEivah (Hebrew: יוֹם הזִּכָּרוֹן לְחַלְלֵי מַעֲרָכוֹת יִשְׂרָאֵל וּלְנִפְגְעֵי פְּעֻלּוֹת הָאֵיבָה), Memorial Day for the Fallen Soldiers of the Wars of Israel and Victims of Actions of Terrorism. Although Yom Hazikaron is normally observed on the 4th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaAtzma’ut, which always follows it) would conflict with Shabbat"
         },
         {
@@ -1749,7 +1749,7 @@
           "hdate": "3 Iyyar 5785",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haatzmaut-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/2e?us=js&um=api",
           "memo": "Israeli Independence Day. Commemorates the declaration of independence of Israel in 1948. Although Yom HaAtzma’ut is normally observed on the 5th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaZikaron, which always precedes it) would conflict with Shabbat"
         },
         {
@@ -1974,7 +1974,7 @@
           "hdate": "14 Iyyar 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/pesach-sheni-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/30?us=js&um=api",
           "memo": "Second Passover, one month after Passover"
         },
         {
@@ -2055,7 +2055,7 @@
           "hdate": "18 Iyyar 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/lag-baomer-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/31?us=js&um=api",
           "memo": "33rd day of counting the Omer. The holiday is a temporary break from the semi-mourning period the counting of the Omer. Practices include lighting bonfires, getting haircuts, and Jewish weddings"
         },
         {
@@ -2271,7 +2271,7 @@
           "hdate": "28 Iyyar 5785",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-yerushalayim-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/32?us=js&um=api",
           "memo": "Jerusalem Day. Commemorates the re-unification of Jerusalem in 1967"
         },
         {
@@ -2316,7 +2316,7 @@
           "hdate": "1 Sivan 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-sivan-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/33?us=js&um=api",
           "memo": "Start of month of Sivan on the Hebrew calendar. Sivan (סִיוָן) is the 9th month of the civil Hebrew year (10th on leap years) and the 3rd month of the biblical Hebrew year. It has 30 days and corresponds to May or June on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -2415,7 +2415,7 @@
           "hdate": "5 Sivan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -2433,7 +2433,7 @@
           "hdate": "6 Sivan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -2451,7 +2451,7 @@
           "hdate": "7 Sivan 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -2703,7 +2703,7 @@
           "hdate": "30 Sivan 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -2721,7 +2721,7 @@
           "hdate": "1 Tamuz 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -2901,7 +2901,7 @@
           "hdate": "17 Tamuz 5785",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-tammuz-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/36?us=js&um=api",
           "memo": "Fast commemorating breaching of the walls of Jerusalem before the destruction of the Second Temple"
         },
         {
@@ -3054,7 +3054,7 @@
           "hdate": "1 Av 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-av-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/38?us=js&um=api",
           "memo": "Start of month of Av on the Hebrew calendar. Av (אָב) is the 11th month of the civil Hebrew year (12th on leap years) and the 5th month of the biblical Hebrew year. It has 30 days and corresponds to July or August on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -3135,7 +3135,7 @@
           "hdate": "8 Av 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-chazon-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/39?us=js&um=api",
           "memo": "Shabbat of Prophecy/Shabbat of Vision. Shabbat before Tish’a B’Av"
         },
         {
@@ -3144,7 +3144,7 @@
           "hdate": "8 Av 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -3162,7 +3162,7 @@
           "hdate": "9 Av 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -3234,7 +3234,7 @@
           "hdate": "15 Av 5785",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-nachamu-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3b?us=js&um=api",
           "memo": "Shabbat after Tish’a B’Av (Shabbat of Consolation). The first of seven Shabbatot leading up to Rosh Hashanah. Named after the Haftarah (from Isaiah 40) which begins with the verse נַחֲמוּ נַחֲמוּ, עַמִּי (“Comfort, oh comfort my people”)"
         },
         {
@@ -3243,7 +3243,7 @@
           "hdate": "15 Av 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bav-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3c?us=js&um=api",
           "memo": "Minor Jewish holiday of love. Observed on the 15th day of the Hebrew month of Av"
         },
         {
@@ -3414,7 +3414,7 @@
           "hdate": "30 Av 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -3432,7 +3432,7 @@
           "hdate": "1 Elul 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/rosh-hashana-labehemot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3e?us=js&um=api",
           "memo": "New Year for Tithing Animals"
         },
         {
@@ -3441,7 +3441,7 @@
           "hdate": "1 Elul 5785",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -3648,7 +3648,7 @@
           "hdate": "20 Elul 5785",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/leil-selichot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5785/3f?us=js&um=api",
           "memo": "Prayers for forgiveness in preparation for the High Holidays"
         },
         {
@@ -3747,7 +3747,7 @@
           "hdate": "29 Elul 5785",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -3765,7 +3765,7 @@
           "hdate": "1 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -3783,7 +3783,7 @@
           "hdate": "2 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -3801,7 +3801,7 @@
           "hdate": "3 Tishrei 5786",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-gedaliah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/02?us=js&um=api",
           "memo": "Fast of the Seventh Month. Commemorates the assassination of the Jewish governor of Judah"
         },
         {
@@ -3837,7 +3837,7 @@
           "hdate": "5 Tishrei 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shuva-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/03?us=js&um=api",
           "memo": "Shabbat of Returning. Shabbat that occurs during the Ten Days of Repentance between Rosh Hashanah and Yom Kippur"
         },
         {
@@ -3882,7 +3882,7 @@
           "hdate": "9 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/04?us=js&um=api",
           "memo": "Evening of Yom Kippur (Day of Atonement), which includes the Kol Nidre service. The Yom Kippur fast begins at sundown and continues for 25 hours"
         },
         {
@@ -3900,7 +3900,7 @@
           "hdate": "10 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/04?us=js&um=api",
           "memo": "Day of Atonement. The holiest day of the year in Judaism, traditionally observed with a 25-hour period of fasting and intensive prayer"
         },
         {
@@ -3954,7 +3954,7 @@
           "hdate": "14 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -3972,7 +3972,7 @@
           "hdate": "15 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -3990,7 +3990,7 @@
           "hdate": "16 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4008,7 +4008,7 @@
           "hdate": "17 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4026,7 +4026,7 @@
           "hdate": "18 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4044,7 +4044,7 @@
           "hdate": "19 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4062,7 +4062,7 @@
           "hdate": "20 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4080,7 +4080,7 @@
           "hdate": "21 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -4098,7 +4098,7 @@
           "hdate": "22 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shmini-atzeret-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/06?us=js&um=api",
           "memo": "Eighth Day of Assembly. Immediately following Sukkot, it is observed as a separate holiday in the Diaspora and is combined with Simchat Torah in Israel"
         },
         {
@@ -4116,7 +4116,7 @@
           "hdate": "23 Tishrei 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/simchat-torah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/07?us=js&um=api",
           "memo": "Day of Celebrating the Torah. Celebration marking the conclusion of the annual cycle of public Torah readings, and the beginning of a new cycle"
         },
         {
@@ -4134,7 +4134,7 @@
           "hdate": "24 Tishrei 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/swords-of-iron-war-memorial-day-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/08?us=js&um=api",
           "memo": "Israeli national memorial day commemorating the fallen victims of the October 7 attacks, and the soldiers of the Israel Defense Forces"
         },
         {
@@ -4215,7 +4215,7 @@
           "hdate": "30 Tishrei 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -4233,7 +4233,7 @@
           "hdate": "1 Cheshvan 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -4539,7 +4539,7 @@
           "hdate": "29 Cheshvan 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/sigd-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0c?us=js&um=api",
           "memo": "Ethiopian Jewish holiday occurring 50 days after Yom Kippur"
         },
         {
@@ -4557,7 +4557,7 @@
           "hdate": "1 Kislev 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-kislev-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0d?us=js&um=api",
           "memo": "Start of month of Kislev on the Hebrew calendar. Kislev (כִּסְלֵו) is the 3rd month of the civil Hebrew year and the 9th month of the biblical Hebrew year. It has 30 or 29 days and corresponds to November or December on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -4818,7 +4818,7 @@
           "hdate": "24 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4836,7 +4836,7 @@
           "hdate": "25 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4854,7 +4854,7 @@
           "hdate": "26 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4872,7 +4872,7 @@
           "hdate": "27 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4890,7 +4890,7 @@
           "hdate": "28 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4908,7 +4908,7 @@
           "hdate": "29 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4935,7 +4935,7 @@
           "hdate": "30 Kislev 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/chag-habanot-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/10?us=js&um=api",
           "memo": "North African Chanukah festival of daughters. Called Eid al-Banat in Arabic, the holiday was most preserved in Tunisia"
         },
         {
@@ -4944,7 +4944,7 @@
           "hdate": "30 Kislev 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -4953,7 +4953,7 @@
           "hdate": "30 Kislev 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4971,7 +4971,7 @@
           "hdate": "1 Tevet 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -4980,7 +4980,7 @@
           "hdate": "1 Tevet 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -4998,7 +4998,7 @@
           "hdate": "2 Tevet 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2025?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -5088,7 +5088,7 @@
           "hdate": "10 Tevet 5786",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/asara-btevet-20251230?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/12?us=js&um=api",
           "memo": "Fast commemorating the siege of Jerusalem"
         },
         {
@@ -5318,7 +5318,7 @@
           "hdate": "1 Sh'vat 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-shvat-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/14?us=js&um=api",
           "memo": "Start of month of Sh’vat on the Hebrew calendar. שְׁבָט (transliterated Sh’vat or Shevat) is the 5th month of the civil Hebrew year and the 11th month of the biblical Hebrew year. It has 30 days and corresponds to January or February on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -5453,7 +5453,7 @@
           "hdate": "13 Sh'vat 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shirah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/15?us=js&um=api",
           "memo": "Shabbat of Song. Shabbat that includes Parashat Beshalach"
         },
         {
@@ -5480,7 +5480,7 @@
           "hdate": "15 Sh'vat 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bishvat-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/16?us=js&um=api",
           "memo": "New Year for Trees. Tu BiShvat is one of four “New Years” mentioned in the Mishnah"
         },
         {
@@ -5615,7 +5615,7 @@
           "hdate": "27 Sh'vat 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shekalim-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/1c?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Adar. Read in preparation for Purim"
         },
         {
@@ -5660,7 +5660,7 @@
           "hdate": "30 Sh'vat 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/17?us=js&um=api",
           "memo": "Start of month of Adar on the Hebrew calendar. Adar (אֲדָר) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 29 days and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -5678,7 +5678,7 @@
           "hdate": "1 Adar 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/17?us=js&um=api",
           "memo": "Start of month of Adar on the Hebrew calendar. Adar (אֲדָר) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 29 days and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -5795,7 +5795,7 @@
           "hdate": "11 Adar 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-zachor-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/1e?us=js&um=api",
           "memo": "Shabbat of Remembrance. Shabbat before Purim"
         },
         {
@@ -5822,7 +5822,7 @@
           "hdate": "13 Adar 5786",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-esther-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/1f?us=js&um=api",
           "memo": "Fast of Esther"
         },
         {
@@ -5831,7 +5831,7 @@
           "hdate": "13 Adar 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -5849,7 +5849,7 @@
           "hdate": "14 Adar 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -5867,7 +5867,7 @@
           "hdate": "15 Adar 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/shushan-purim-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/21?us=js&um=api",
           "memo": "Purim celebrated in Jerusalem and walled cities"
         },
         {
@@ -5912,7 +5912,7 @@
           "hdate": "18 Adar 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-parah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/23?us=js&um=api",
           "memo": "Shabbat of the Red Heifer. Shabbat before Shabbat HaChodesh, in preparation for Passover"
         },
         {
@@ -5993,7 +5993,7 @@
           "hdate": "25 Adar 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hachodesh-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/24?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Nissan. Read in preparation for Passover"
         },
         {
@@ -6056,7 +6056,7 @@
           "hdate": "1 Nisan 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-nisan-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/25?us=js&um=api",
           "memo": "Start of month of Nisan on the Hebrew calendar. נִיסָן (transliterated Nisan or Nissan) is the 7th month of the civil Hebrew year (8th on leap years) and the 1st month of the biblical Hebrew year. It has 30 days and corresponds to March or April on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -6164,7 +6164,7 @@
           "hdate": "10 Nisan 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hagadol-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/27?us=js&um=api",
           "memo": "Shabbat before Pesach (The Great Shabbat)"
         },
         {
@@ -6173,7 +6173,7 @@
           "hdate": "10 Nisan 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haaliyah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/28?us=js&um=api",
           "memo": "Recognizes Aliyah, immigration to the Jewish State of Israel"
         },
         {
@@ -6218,7 +6218,7 @@
           "hdate": "14 Nisan 5786",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-bechorot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/29?us=js&um=api",
           "memo": "Fast of the First Born"
         },
         {
@@ -6227,7 +6227,7 @@
           "hdate": "14 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6245,7 +6245,7 @@
           "hdate": "15 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6263,7 +6263,7 @@
           "hdate": "16 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6290,7 +6290,7 @@
           "hdate": "17 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6317,7 +6317,7 @@
           "hdate": "18 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6344,7 +6344,7 @@
           "hdate": "19 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6371,7 +6371,7 @@
           "hdate": "20 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6398,7 +6398,7 @@
           "hdate": "21 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6425,7 +6425,7 @@
           "hdate": "22 Nisan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -6542,7 +6542,7 @@
           "hdate": "27 Nisan 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hashoah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2b?us=js&um=api",
           "memo": "Holocaust Memorial Day"
         },
         {
@@ -6605,7 +6605,7 @@
           "hdate": "30 Nisan 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -6641,7 +6641,7 @@
           "hdate": "1 Iyyar 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -6704,7 +6704,7 @@
           "hdate": "4 Iyyar 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hazikaron-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2d?us=js&um=api",
           "memo": "Israeli Memorial Day. Remembers those who died in the War of Independence and other wars in Israel. The full name of the holiday is Yom HaZikaron LeHalalei Ma’arakhot Yisrael ul’Nifge’ei Pe’ulot HaEivah (Hebrew: יוֹם הזִּכָּרוֹן לְחַלְלֵי מַעֲרָכוֹת יִשְׂרָאֵל וּלְנִפְגְעֵי פְּעֻלּוֹת הָאֵיבָה), Memorial Day for the Fallen Soldiers of the Wars of Israel and Victims of Actions of Terrorism. Although Yom Hazikaron is normally observed on the 4th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaAtzma’ut, which always follows it) would conflict with Shabbat"
         },
         {
@@ -6731,7 +6731,7 @@
           "hdate": "5 Iyyar 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haatzmaut-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/2e?us=js&um=api",
           "memo": "Israeli Independence Day. Commemorates the declaration of independence of Israel in 1948. Although Yom HaAtzma’ut is normally observed on the 5th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaZikaron, which always precedes it) would conflict with Shabbat"
         },
         {
@@ -6911,7 +6911,7 @@
           "hdate": "14 Iyyar 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/pesach-sheni-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/30?us=js&um=api",
           "memo": "Second Passover, one month after Passover"
         },
         {
@@ -7001,7 +7001,7 @@
           "hdate": "18 Iyyar 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/lag-baomer-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/31?us=js&um=api",
           "memo": "33rd day of counting the Omer. The holiday is a temporary break from the semi-mourning period the counting of the Omer. Practices include lighting bonfires, getting haircuts, and Jewish weddings"
         },
         {
@@ -7199,7 +7199,7 @@
           "hdate": "28 Iyyar 5786",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-yerushalayim-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/32?us=js&um=api",
           "memo": "Jerusalem Day. Commemorates the re-unification of Jerusalem in 1967"
         },
         {
@@ -7262,7 +7262,7 @@
           "hdate": "1 Sivan 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-sivan-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/33?us=js&um=api",
           "memo": "Start of month of Sivan on the Hebrew calendar. Sivan (סִיוָן) is the 9th month of the civil Hebrew year (10th on leap years) and the 3rd month of the biblical Hebrew year. It has 30 days and corresponds to May or June on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -7352,7 +7352,7 @@
           "hdate": "5 Sivan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -7370,7 +7370,7 @@
           "hdate": "6 Sivan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -7388,7 +7388,7 @@
           "hdate": "7 Sivan 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -7640,7 +7640,7 @@
           "hdate": "30 Sivan 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -7658,7 +7658,7 @@
           "hdate": "1 Tamuz 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -7829,7 +7829,7 @@
           "hdate": "17 Tamuz 5786",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-tammuz-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/36?us=js&um=api",
           "memo": "Fast commemorating breaching of the walls of Jerusalem before the destruction of the Second Temple"
         },
         {
@@ -7982,7 +7982,7 @@
           "hdate": "1 Av 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-av-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/38?us=js&um=api",
           "memo": "Start of month of Av on the Hebrew calendar. Av (אָב) is the 11th month of the civil Hebrew year (12th on leap years) and the 5th month of the biblical Hebrew year. It has 30 days and corresponds to July or August on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -8027,7 +8027,7 @@
           "hdate": "4 Av 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-chazon-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/39?us=js&um=api",
           "memo": "Shabbat of Prophecy/Shabbat of Vision. Shabbat before Tish’a B’Av"
         },
         {
@@ -8072,7 +8072,7 @@
           "hdate": "8 Av 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -8090,7 +8090,7 @@
           "hdate": "9 Av 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -8126,7 +8126,7 @@
           "hdate": "11 Av 5786",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-nachamu-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3b?us=js&um=api",
           "memo": "Shabbat after Tish’a B’Av (Shabbat of Consolation). The first of seven Shabbatot leading up to Rosh Hashanah. Named after the Haftarah (from Isaiah 40) which begins with the verse נַחֲמוּ נַחֲמוּ, עַמִּי (“Comfort, oh comfort my people”)"
         },
         {
@@ -8171,7 +8171,7 @@
           "hdate": "15 Av 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bav-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3c?us=js&um=api",
           "memo": "Minor Jewish holiday of love. Observed on the 15th day of the Hebrew month of Av"
         },
         {
@@ -8342,7 +8342,7 @@
           "hdate": "30 Av 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -8360,7 +8360,7 @@
           "hdate": "1 Elul 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/rosh-hashana-labehemot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3e?us=js&um=api",
           "memo": "New Year for Tithing Animals"
         },
         {
@@ -8369,7 +8369,7 @@
           "hdate": "1 Elul 5786",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -8612,7 +8612,7 @@
           "hdate": "23 Elul 5786",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/leil-selichot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5786/3f?us=js&um=api",
           "memo": "Prayers for forgiveness in preparation for the High Holidays"
         },
         {
@@ -8675,7 +8675,7 @@
           "hdate": "29 Elul 5786",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -8693,7 +8693,7 @@
           "hdate": "1 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -8711,7 +8711,7 @@
           "hdate": "2 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -8729,7 +8729,7 @@
           "hdate": "3 Tishrei 5787",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-gedaliah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/02?us=js&um=api",
           "memo": "Fast of the Seventh Month. Commemorates the assassination of the Jewish governor of Judah"
         },
         {
@@ -8792,7 +8792,7 @@
           "hdate": "8 Tishrei 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shuva-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/03?us=js&um=api",
           "memo": "Shabbat of Returning. Shabbat that occurs during the Ten Days of Repentance between Rosh Hashanah and Yom Kippur"
         },
         {
@@ -8810,7 +8810,7 @@
           "hdate": "9 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/04?us=js&um=api",
           "memo": "Evening of Yom Kippur (Day of Atonement), which includes the Kol Nidre service. The Yom Kippur fast begins at sundown and continues for 25 hours"
         },
         {
@@ -8828,7 +8828,7 @@
           "hdate": "10 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/04?us=js&um=api",
           "memo": "Day of Atonement. The holiest day of the year in Judaism, traditionally observed with a 25-hour period of fasting and intensive prayer"
         },
         {
@@ -8873,7 +8873,7 @@
           "hdate": "14 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8891,7 +8891,7 @@
           "hdate": "15 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8909,7 +8909,7 @@
           "hdate": "16 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8927,7 +8927,7 @@
           "hdate": "17 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8945,7 +8945,7 @@
           "hdate": "18 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8963,7 +8963,7 @@
           "hdate": "19 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8981,7 +8981,7 @@
           "hdate": "20 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -8999,7 +8999,7 @@
           "hdate": "21 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -9017,7 +9017,7 @@
           "hdate": "22 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shmini-atzeret-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/06?us=js&um=api",
           "memo": "Eighth Day of Assembly. Immediately following Sukkot, it is observed as a separate holiday in the Diaspora and is combined with Simchat Torah in Israel"
         },
         {
@@ -9035,7 +9035,7 @@
           "hdate": "23 Tishrei 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/simchat-torah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/07?us=js&um=api",
           "memo": "Day of Celebrating the Torah. Celebration marking the conclusion of the annual cycle of public Torah readings, and the beginning of a new cycle"
         },
         {
@@ -9053,7 +9053,7 @@
           "hdate": "24 Tishrei 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/swords-of-iron-war-memorial-day-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/08?us=js&um=api",
           "memo": "Israeli national memorial day commemorating the fallen victims of the October 7 attacks, and the soldiers of the Israel Defense Forces"
         },
         {
@@ -9134,7 +9134,7 @@
           "hdate": "30 Tishrei 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9152,7 +9152,7 @@
           "hdate": "1 Cheshvan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9458,7 +9458,7 @@
           "hdate": "29 Cheshvan 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/sigd-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0c?us=js&um=api",
           "memo": "Ethiopian Jewish holiday occurring 50 days after Yom Kippur"
         },
         {
@@ -9476,7 +9476,7 @@
           "hdate": "30 Cheshvan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-kislev-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0d?us=js&um=api",
           "memo": "Start of month of Kislev on the Hebrew calendar. Kislev (כִּסְלֵו) is the 3rd month of the civil Hebrew year and the 9th month of the biblical Hebrew year. It has 30 or 29 days and corresponds to November or December on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9494,7 +9494,7 @@
           "hdate": "1 Kislev 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-kislev-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0d?us=js&um=api",
           "memo": "Start of month of Kislev on the Hebrew calendar. Kislev (כִּסְלֵו) is the 3rd month of the civil Hebrew year and the 9th month of the biblical Hebrew year. It has 30 or 29 days and corresponds to November or December on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9737,7 +9737,7 @@
           "hdate": "24 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9773,7 +9773,7 @@
           "hdate": "25 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9791,7 +9791,7 @@
           "hdate": "26 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9809,7 +9809,7 @@
           "hdate": "27 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9827,7 +9827,7 @@
           "hdate": "28 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9845,7 +9845,7 @@
           "hdate": "29 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9863,7 +9863,7 @@
           "hdate": "30 Kislev 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/chag-habanot-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/10?us=js&um=api",
           "memo": "North African Chanukah festival of daughters. Called Eid al-Banat in Arabic, the holiday was most preserved in Tunisia"
         },
         {
@@ -9872,7 +9872,7 @@
           "hdate": "30 Kislev 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9881,7 +9881,7 @@
           "hdate": "30 Kislev 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9899,7 +9899,7 @@
           "hdate": "1 Tevet 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -9908,7 +9908,7 @@
           "hdate": "1 Tevet 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -9935,7 +9935,7 @@
           "hdate": "2 Tevet 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2026?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -10025,7 +10025,7 @@
           "hdate": "10 Tevet 5787",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/asara-btevet-20261220?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/12?us=js&um=api",
           "memo": "Fast commemorating the siege of Jerusalem"
         },
         {
@@ -10255,7 +10255,7 @@
           "hdate": "1 Sh'vat 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-shvat-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/14?us=js&um=api",
           "memo": "Start of month of Sh’vat on the Hebrew calendar. שְׁבָט (transliterated Sh’vat or Shevat) is the 5th month of the civil Hebrew year and the 11th month of the biblical Hebrew year. It has 30 days and corresponds to January or February on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -10408,7 +10408,7 @@
           "hdate": "15 Sh'vat 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shirah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/15?us=js&um=api",
           "memo": "Shabbat of Song. Shabbat that includes Parashat Beshalach"
         },
         {
@@ -10417,7 +10417,7 @@
           "hdate": "15 Sh'vat 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bishvat-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/16?us=js&um=api",
           "memo": "New Year for Trees. Tu BiShvat is one of four “New Years” mentioned in the Mishnah"
         },
         {
@@ -10588,7 +10588,7 @@
           "hdate": "30 Sh'vat 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-i-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/18?us=js&um=api",
           "memo": "Start of month of Adar I (on leap years) on the Hebrew calendar. Adar I (אֲדָר א׳) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 30 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -10606,7 +10606,7 @@
           "hdate": "1 Adar I 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-i-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/18?us=js&um=api",
           "memo": "Start of month of Adar I (on leap years) on the Hebrew calendar. Adar I (אֲדָר א׳) is the 6th month of the civil Hebrew year and the 12th month of the biblical Hebrew year. It has 30 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -10750,7 +10750,7 @@
           "hdate": "14 Adar I 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/purim-katan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1a?us=js&um=api",
           "memo": "Minor Purim celebration during Adar I on leap years"
         },
         {
@@ -10768,7 +10768,7 @@
           "hdate": "15 Adar I 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/shushan-purim-katan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1b?us=js&um=api",
           "memo": "Minor Purim celebration during Adar I on leap years in Jerusalem and walled cities"
         },
         {
@@ -10903,7 +10903,7 @@
           "hdate": "27 Adar I 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shekalim-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1c?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Adar. Read in preparation for Purim"
         },
         {
@@ -10948,7 +10948,7 @@
           "hdate": "30 Adar I 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-ii-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1d?us=js&um=api",
           "memo": "Start of month of Adar II (on leap years) on the Hebrew calendar. Adar II (אֲדָר ב׳), sometimes “Adar Bet” or “Adar Sheni”, is the 7th month of the civil Hebrew year and the 13th month of the Hebrew year. It has 29 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -10966,7 +10966,7 @@
           "hdate": "1 Adar II 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-adar-ii-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1d?us=js&um=api",
           "memo": "Start of month of Adar II (on leap years) on the Hebrew calendar. Adar II (אֲדָר ב׳), sometimes “Adar Bet” or “Adar Sheni”, is the 7th month of the civil Hebrew year and the 13th month of the Hebrew year. It has 29 days, occurs only on leap years, and corresponds to February or March on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -11083,7 +11083,7 @@
           "hdate": "11 Adar II 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-zachor-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1e?us=js&um=api",
           "memo": "Shabbat of Remembrance. Shabbat before Purim"
         },
         {
@@ -11110,7 +11110,7 @@
           "hdate": "13 Adar II 5787",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-esther-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/1f?us=js&um=api",
           "memo": "Fast of Esther"
         },
         {
@@ -11119,7 +11119,7 @@
           "hdate": "13 Adar II 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -11137,7 +11137,7 @@
           "hdate": "14 Adar II 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/purim-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/20?us=js&um=api",
           "memo": "Celebration of Jewish deliverance as told by Megilat Esther. It commemorates a time when the Jewish people living in Persia were saved from extermination"
         },
         {
@@ -11155,7 +11155,7 @@
           "hdate": "15 Adar II 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/shushan-purim-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/21?us=js&um=api",
           "memo": "Purim celebrated in Jerusalem and walled cities"
         },
         {
@@ -11200,7 +11200,7 @@
           "hdate": "18 Adar II 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-parah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/23?us=js&um=api",
           "memo": "Shabbat of the Red Heifer. Shabbat before Shabbat HaChodesh, in preparation for Passover"
         },
         {
@@ -11281,7 +11281,7 @@
           "hdate": "25 Adar II 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hachodesh-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/24?us=js&um=api",
           "memo": "Shabbat before Rosh Chodesh Nissan. Read in preparation for Passover"
         },
         {
@@ -11344,7 +11344,7 @@
           "hdate": "1 Nisan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-nisan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/25?us=js&um=api",
           "memo": "Start of month of Nisan on the Hebrew calendar. נִיסָן (transliterated Nisan or Nissan) is the 7th month of the civil Hebrew year (8th on leap years) and the 1st month of the biblical Hebrew year. It has 30 days and corresponds to March or April on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -11452,7 +11452,7 @@
           "hdate": "10 Nisan 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-hagadol-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/27?us=js&um=api",
           "memo": "Shabbat before Pesach (The Great Shabbat)"
         },
         {
@@ -11461,7 +11461,7 @@
           "hdate": "10 Nisan 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haaliyah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/28?us=js&um=api",
           "memo": "Recognizes Aliyah, immigration to the Jewish State of Israel"
         },
         {
@@ -11506,7 +11506,7 @@
           "hdate": "14 Nisan 5787",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/taanit-bechorot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/29?us=js&um=api",
           "memo": "Fast of the First Born"
         },
         {
@@ -11515,7 +11515,7 @@
           "hdate": "14 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11533,7 +11533,7 @@
           "hdate": "15 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11551,7 +11551,7 @@
           "hdate": "16 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11578,7 +11578,7 @@
           "hdate": "17 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11605,7 +11605,7 @@
           "hdate": "18 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11632,7 +11632,7 @@
           "hdate": "19 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11659,7 +11659,7 @@
           "hdate": "20 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11686,7 +11686,7 @@
           "hdate": "21 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11713,7 +11713,7 @@
           "hdate": "22 Nisan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/pesach-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2a?us=js&um=api",
           "memo": "Passover, the Feast of Unleavened Bread. Also called Chag HaMatzot (the Festival of Matzah), it commemorates the Exodus and freedom of the Israelites from ancient Egypt"
         },
         {
@@ -11830,7 +11830,7 @@
           "hdate": "27 Nisan 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hashoah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2b?us=js&um=api",
           "memo": "Holocaust Memorial Day"
         },
         {
@@ -11893,7 +11893,7 @@
           "hdate": "30 Nisan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -11929,7 +11929,7 @@
           "hdate": "1 Iyyar 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-iyyar-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2c?us=js&um=api",
           "memo": "Start of month of Iyyar on the Hebrew calendar. אִיָּיר (transliterated Iyyar or Iyar) is the 8th month of the civil Hebrew year (9th on leap years) and the 2nd month of the biblical Hebrew year. It has 29 days and corresponds to April or May on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -11992,7 +11992,7 @@
           "hdate": "4 Iyyar 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-hazikaron-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2d?us=js&um=api",
           "memo": "Israeli Memorial Day. Remembers those who died in the War of Independence and other wars in Israel. The full name of the holiday is Yom HaZikaron LeHalalei Ma’arakhot Yisrael ul’Nifge’ei Pe’ulot HaEivah (Hebrew: יוֹם הזִּכָּרוֹן לְחַלְלֵי מַעֲרָכוֹת יִשְׂרָאֵל וּלְנִפְגְעֵי פְּעֻלּוֹת הָאֵיבָה), Memorial Day for the Fallen Soldiers of the Wars of Israel and Victims of Actions of Terrorism. Although Yom Hazikaron is normally observed on the 4th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaAtzma’ut, which always follows it) would conflict with Shabbat"
         },
         {
@@ -12019,7 +12019,7 @@
           "hdate": "5 Iyyar 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-haatzmaut-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/2e?us=js&um=api",
           "memo": "Israeli Independence Day. Commemorates the declaration of independence of Israel in 1948. Although Yom HaAtzma’ut is normally observed on the 5th of Iyyar, it may be moved earlier or postponed if observance of the holiday (or Yom HaZikaron, which always precedes it) would conflict with Shabbat"
         },
         {
@@ -12199,7 +12199,7 @@
           "hdate": "14 Iyyar 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/pesach-sheni-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/30?us=js&um=api",
           "memo": "Second Passover, one month after Passover"
         },
         {
@@ -12289,7 +12289,7 @@
           "hdate": "18 Iyyar 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/lag-baomer-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/31?us=js&um=api",
           "memo": "33rd day of counting the Omer. The holiday is a temporary break from the semi-mourning period the counting of the Omer. Practices include lighting bonfires, getting haircuts, and Jewish weddings"
         },
         {
@@ -12487,7 +12487,7 @@
           "hdate": "28 Iyyar 5787",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/yom-yerushalayim-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/32?us=js&um=api",
           "memo": "Jerusalem Day. Commemorates the re-unification of Jerusalem in 1967"
         },
         {
@@ -12550,7 +12550,7 @@
           "hdate": "1 Sivan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-sivan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/33?us=js&um=api",
           "memo": "Start of month of Sivan on the Hebrew calendar. Sivan (סִיוָן) is the 9th month of the civil Hebrew year (10th on leap years) and the 3rd month of the biblical Hebrew year. It has 30 days and corresponds to May or June on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -12640,7 +12640,7 @@
           "hdate": "5 Sivan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -12658,7 +12658,7 @@
           "hdate": "6 Sivan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -12676,7 +12676,7 @@
           "hdate": "7 Sivan 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shavuot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/34?us=js&um=api",
           "memo": "Festival of Weeks. Commemorates the giving of the Torah at Mount Sinai"
         },
         {
@@ -12928,7 +12928,7 @@
           "hdate": "30 Sivan 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -12946,7 +12946,7 @@
           "hdate": "1 Tamuz 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tamuz-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/35?us=js&um=api",
           "memo": "Start of month of Tammuz on the Hebrew calendar. תַּמּוּז (transliterated Tamuz or Tammuz) is the 10th month of the civil Hebrew year (11th on leap years) and the 4th month of the biblical Hebrew year. It has 29 days and corresponds to June or July on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -13117,7 +13117,7 @@
           "hdate": "17 Tamuz 5787",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-tammuz-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/36?us=js&um=api",
           "memo": "Fast commemorating breaching of the walls of Jerusalem before the destruction of the Second Temple"
         },
         {
@@ -13270,7 +13270,7 @@
           "hdate": "1 Av 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-av-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/38?us=js&um=api",
           "memo": "Start of month of Av on the Hebrew calendar. Av (אָב) is the 11th month of the civil Hebrew year (12th on leap years) and the 5th month of the biblical Hebrew year. It has 30 days and corresponds to July or August on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -13315,7 +13315,7 @@
           "hdate": "4 Av 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-chazon-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/39?us=js&um=api",
           "memo": "Shabbat of Prophecy/Shabbat of Vision. Shabbat before Tish’a B’Av"
         },
         {
@@ -13360,7 +13360,7 @@
           "hdate": "8 Av 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -13378,7 +13378,7 @@
           "hdate": "9 Av 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/tisha-bav-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3a?us=js&um=api",
           "memo": "The Ninth of Av. Fast commemorating the destruction of the two Temples"
         },
         {
@@ -13414,7 +13414,7 @@
           "hdate": "11 Av 5787",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-nachamu-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3b?us=js&um=api",
           "memo": "Shabbat after Tish’a B’Av (Shabbat of Consolation). The first of seven Shabbatot leading up to Rosh Hashanah. Named after the Haftarah (from Isaiah 40) which begins with the verse נַחֲמוּ נַחֲמוּ, עַמִּי (“Comfort, oh comfort my people”)"
         },
         {
@@ -13459,7 +13459,7 @@
           "hdate": "15 Av 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/tu-bav-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3c?us=js&um=api",
           "memo": "Minor Jewish holiday of love. Observed on the 15th day of the Hebrew month of Av"
         },
         {
@@ -13630,7 +13630,7 @@
           "hdate": "30 Av 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -13648,7 +13648,7 @@
           "hdate": "1 Elul 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/rosh-hashana-labehemot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3e?us=js&um=api",
           "memo": "New Year for Tithing Animals"
         },
         {
@@ -13657,7 +13657,7 @@
           "hdate": "1 Elul 5787",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-elul-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3d?us=js&um=api",
           "memo": "Start of month of Elul on the Hebrew calendar. Elul (אֱלוּל) is the 12th month of the civil Hebrew year (13th on leap years) and the 6th month of the biblical Hebrew year. It has 29 days and corresponds to August or September on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -13900,7 +13900,7 @@
           "hdate": "23 Elul 5787",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/leil-selichot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5787/3f?us=js&um=api",
           "memo": "Prayers for forgiveness in preparation for the High Holidays"
         },
         {
@@ -13963,7 +13963,7 @@
           "hdate": "29 Elul 5787",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -13981,7 +13981,7 @@
           "hdate": "1 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -13999,7 +13999,7 @@
           "hdate": "2 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/rosh-hashana-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/01?us=js&um=api",
           "memo": "The Jewish New Year. Also spelled Rosh Hashanah"
         },
         {
@@ -14017,7 +14017,7 @@
           "hdate": "3 Tishrei 5788",
           "category": "holiday",
           "subcat": "fast",
-          "link": "https://hebcal.com/h/tzom-gedaliah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/02?us=js&um=api",
           "memo": "Fast of the Seventh Month. Commemorates the assassination of the Jewish governor of Judah"
         },
         {
@@ -14080,7 +14080,7 @@
           "hdate": "8 Tishrei 5788",
           "category": "holiday",
           "subcat": "shabbat",
-          "link": "https://hebcal.com/h/shabbat-shuva-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/03?us=js&um=api",
           "memo": "Shabbat of Returning. Shabbat that occurs during the Ten Days of Repentance between Rosh Hashanah and Yom Kippur"
         },
         {
@@ -14098,7 +14098,7 @@
           "hdate": "9 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/04?us=js&um=api",
           "memo": "Evening of Yom Kippur (Day of Atonement), which includes the Kol Nidre service. The Yom Kippur fast begins at sundown and continues for 25 hours"
         },
         {
@@ -14116,7 +14116,7 @@
           "hdate": "10 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/yom-kippur-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/04?us=js&um=api",
           "memo": "Day of Atonement. The holiest day of the year in Judaism, traditionally observed with a 25-hour period of fasting and intensive prayer"
         },
         {
@@ -14161,7 +14161,7 @@
           "hdate": "14 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14179,7 +14179,7 @@
           "hdate": "15 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14197,7 +14197,7 @@
           "hdate": "16 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14215,7 +14215,7 @@
           "hdate": "17 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14233,7 +14233,7 @@
           "hdate": "18 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14251,7 +14251,7 @@
           "hdate": "19 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14269,7 +14269,7 @@
           "hdate": "20 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14287,7 +14287,7 @@
           "hdate": "21 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/sukkot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/05?us=js&um=api",
           "memo": "Feast of Booths. Also called the Feast of Tabernacles, the seven-day holiday is one of the Three Pilgrimage Festivals (Hebrew: שלוש רגלים, shalosh regalim)"
         },
         {
@@ -14305,7 +14305,7 @@
           "hdate": "22 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/shmini-atzeret-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/06?us=js&um=api",
           "memo": "Eighth Day of Assembly. Immediately following Sukkot, it is observed as a separate holiday in the Diaspora and is combined with Simchat Torah in Israel"
         },
         {
@@ -14323,7 +14323,7 @@
           "hdate": "23 Tishrei 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/simchat-torah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/07?us=js&um=api",
           "memo": "Day of Celebrating the Torah. Celebration marking the conclusion of the annual cycle of public Torah readings, and the beginning of a new cycle"
         },
         {
@@ -14341,7 +14341,7 @@
           "hdate": "24 Tishrei 5788",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/swords-of-iron-war-memorial-day-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/08?us=js&um=api",
           "memo": "Israeli national memorial day commemorating the fallen victims of the October 7 attacks, and the soldiers of the Israel Defense Forces"
         },
         {
@@ -14422,7 +14422,7 @@
           "hdate": "30 Tishrei 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -14440,7 +14440,7 @@
           "hdate": "1 Cheshvan 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-cheshvan-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/09?us=js&um=api",
           "memo": "Start of month of Cheshvan on the Hebrew calendar. חֶשְׁוָן (transliterated Cheshvan or Heshvan) is the 2nd month of the civil Hebrew year and the 8th month of the biblical Hebrew year. It has 29 or 30 days and corresponds to October or November on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -14746,7 +14746,7 @@
           "hdate": "29 Cheshvan 5788",
           "category": "holiday",
           "subcat": "modern",
-          "link": "https://hebcal.com/h/sigd-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0c?us=js&um=api",
           "memo": "Ethiopian Jewish holiday occurring 50 days after Yom Kippur"
         },
         {
@@ -14764,7 +14764,7 @@
           "hdate": "30 Cheshvan 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-kislev-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0d?us=js&um=api",
           "memo": "Start of month of Kislev on the Hebrew calendar. Kislev (כִּסְלֵו) is the 3rd month of the civil Hebrew year and the 9th month of the biblical Hebrew year. It has 30 or 29 days and corresponds to November or December on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -14782,7 +14782,7 @@
           "hdate": "1 Kislev 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-kislev-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0d?us=js&um=api",
           "memo": "Start of month of Kislev on the Hebrew calendar. Kislev (כִּסְלֵו) is the 3rd month of the civil Hebrew year and the 9th month of the biblical Hebrew year. It has 30 or 29 days and corresponds to November or December on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -15025,7 +15025,7 @@
           "hdate": "24 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15061,7 +15061,7 @@
           "hdate": "25 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15079,7 +15079,7 @@
           "hdate": "26 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15097,7 +15097,7 @@
           "hdate": "27 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15115,7 +15115,7 @@
           "hdate": "28 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15133,7 +15133,7 @@
           "hdate": "29 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15151,7 +15151,7 @@
           "hdate": "30 Kislev 5788",
           "category": "holiday",
           "subcat": "minor",
-          "link": "https://hebcal.com/h/chag-habanot-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/10?us=js&um=api",
           "memo": "North African Chanukah festival of daughters. Called Eid al-Banat in Arabic, the holiday was most preserved in Tunisia"
         },
         {
@@ -15160,7 +15160,7 @@
           "hdate": "30 Kislev 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -15169,7 +15169,7 @@
           "hdate": "30 Kislev 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         },
         {
@@ -15187,7 +15187,7 @@
           "hdate": "1 Tevet 5788",
           "category": "roshchodesh",
           "subcat": null,
-          "link": "https://hebcal.com/h/rosh-chodesh-tevet-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/11?us=js&um=api",
           "memo": "Start of month of Tevet on the Hebrew calendar. Tevet (טֵבֵת) is the 4th month of the civil Hebrew year and the 10th month of the biblical Hebrew year. It has 29 days and corresponds to December or January on the Gregorian calendar. רֹאשׁ חוֹדֶשׁ, transliterated Rosh Chodesh or Rosh Hodesh, is a minor holiday that occurs at the beginning of every month in the Hebrew calendar. It is marked by the birth of a new moon"
         },
         {
@@ -15196,7 +15196,7 @@
           "hdate": "1 Tevet 5788",
           "category": "holiday",
           "subcat": "major",
-          "link": "https://hebcal.com/h/chanukah-2027?us=js&um=api",
+          "link": "https://hebcal.com/h/5788/0f?us=js&um=api",
           "memo": "Hanukkah, the Jewish festival of rededication. Also known as the Festival of Lights, the eight-day festival is observed by lighting the candles of a hanukkiah (menorah)"
         }
       ],
